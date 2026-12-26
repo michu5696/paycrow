@@ -1,5 +1,7 @@
 # paycrow
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-michu5696-paycrow-bcc42f68/badge.svg)](https://www.tensorblock.co/mcp/servers/github-michu5696-paycrow-bcc42f68)
+
 The trust layer for agent-to-agent commerce. Escrow protection with **real dispute resolution** for x402 payments on Base.
 
 Agents pay for API calls with USDC via [x402](https://x402.org). But payments are final — no refunds, no disputes, no recourse. Every other escrow service says "no disputes, no chargebacks." **PayCrow is different**: funds are locked until delivery is verified, with on-chain dispute resolution if something goes wrong.
